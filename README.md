@@ -1,16 +1,21 @@
-## Hi there 👋
+# Noham Slimani
 
-<!--
-**nohamslm/nohamslm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data & AI Engineering Student at ECE Paris  
+S&OP Engineering Apprentice at Safran Electronics & Defense
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a third-year engineering student based in Paris, France.
+My main interests are data analytics, artificial intelligence,
+software development and industrial planning.
+
+## Technical skills
+
+- **Programming:** Python, SQL, Java, C, C++, HTML
+- **Data & BI:** Power BI, Power Query, DAX, Excel
+- **Tools:** Git, GitHub, Linux, VBA
+- **Supply Chain:** S&OP, APS, ERP, Data Modeling
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/noham-slimani/)
