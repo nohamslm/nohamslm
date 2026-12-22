@@ -1,21 +1,30 @@
-# Noham Slimani
+<h1 align="center">Noham Slimani</h1>
 
-Data & AI Engineering Student at ECE Paris  
-S&OP Engineering Apprentice at Safran Electronics & Defense
+<p align="center">
+  <b>Data & AI Engineering Student at ECE Paris</b><br>
+  S&OP Engineering Apprentice at Safran
+</p>
+
+<p align="center">
+  Paris, France ·
+  <a href="https://www.linkedin.com/in/noham-slimani/">LinkedIn</a>
+</p>
+
+---
 
 ## About me
 
-I'm a third-year engineering student based in Paris, France.
-My main interests are data analytics, artificial intelligence,
-software development and industrial planning.
+Third-year engineering student specializing in Data and Artificial Intelligence, with professional experience in business intelligence, data modeling and industrial planning.
 
 ## Technical skills
 
-- **Programming:** Python, SQL, Java, C, C++, HTML
-- **Data & BI:** Power BI, Power Query, DAX, Excel
-- **Tools:** Git, GitHub, Linux, VBA
-- **Supply Chain:** S&OP, APS, ERP, Data Modeling
+| Domain | Technologies |
+|---|---|
+| Programming | Python, SQL, Java, C, C++, HTML |
+| Data & BI | Power BI, Power Query, DAX, Excel |
+| Tools | Git, GitHub, Linux, VBA |
+| Supply Chain | S&OP, APS, ERP, Master Data Management |
 
-## Contact
+## Selected projects
 
-[LinkedIn](https://www.linkedin.com/in/noham-slimani/)
+Coming soon.
